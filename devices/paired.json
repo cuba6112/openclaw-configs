@@ -1,0 +1,105 @@
+{
+  "8fba060200d3c062967b332f6b112541ed990dc342bb5193f7f5c2e13f8429f9": {
+    "deviceId": "8fba060200d3c062967b332f6b112541ed990dc342bb5193f7f5c2e13f8429f9",
+    "publicKey": "TNsKrAhMrJdw8Vrt2hUtRkX2k0t_6vk4meMsH7EB_wY",
+    "platform": "darwin",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "d0bda6921ff5428a9458c476afaa4666",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1769928205711,
+        "lastUsedAtMs": 1770987612252
+      }
+    },
+    "createdAtMs": 1769928205711,
+    "approvedAtMs": 1769928205711,
+    "displayName": "agent"
+  },
+  "b4143ce861163b93055eea264ca6714cc2c07c2433b96a3602680124535b17f1": {
+    "deviceId": "b4143ce861163b93055eea264ca6714cc2c07c2433b96a3602680124535b17f1",
+    "publicKey": "XiMPEQnXLNhDWVVJDt5rURvkeUx708ZTT97ZUaExerw",
+    "platform": "MacIntel",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "d43b2d4e234d419ca3cb3815da51a062",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1769928224587,
+        "lastUsedAtMs": 1769929767010
+      }
+    },
+    "createdAtMs": 1769928224587,
+    "approvedAtMs": 1769928224587
+  },
+  "f57359ba387ec8e1e389e752270d14ad1c1521185b85fb81cc14bf171242849a": {
+    "deviceId": "f57359ba387ec8e1e389e752270d14ad1c1521185b85fb81cc14bf171242849a",
+    "publicKey": "r5ovyrzQEXHnFQlINioIl-TsfNQhLU_Zi_bAW7qFn8g",
+    "displayName": "mini-munoz",
+    "platform": "macOS 26.2.0",
+    "clientId": "openclaw-macos",
+    "clientMode": "ui",
+    "role": "operator",
+    "roles": [
+      "operator",
+      "node"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "5b91ae22eb75494c84616c3e17b39e56",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1769951134179,
+        "lastUsedAtMs": 1769973362231
+      },
+      "node": {
+        "token": "e43857e02c2b4052811cfe7c25f50efa",
+        "role": "node",
+        "scopes": [],
+        "createdAtMs": 1769951143778,
+        "lastUsedAtMs": 1769973362012
+      }
+    },
+    "createdAtMs": 1769951134179,
+    "approvedAtMs": 1769951143778
+  }
+}

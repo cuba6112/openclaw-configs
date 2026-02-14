@@ -1,0 +1,1 @@
+/Users/cuba6112/.openclaw/mind-mirror-tui/target/release/mind-mirror: /Users/cuba6112/.openclaw/mind-mirror-tui/src/app.rs /Users/cuba6112/.openclaw/mind-mirror-tui/src/events.rs /Users/cuba6112/.openclaw/mind-mirror-tui/src/main.rs /Users/cuba6112/.openclaw/mind-mirror-tui/src/ui.rs
